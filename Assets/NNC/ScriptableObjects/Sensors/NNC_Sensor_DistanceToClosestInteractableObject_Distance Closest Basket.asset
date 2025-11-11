@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 637ca83513dfaa546bc46777ad568ef9, type: 3}
+  m_Name: NNC_Sensor_DistanceToClosestInteractableObject_Distance Closest Basket
+  m_EditorClassIdentifier: 
+  Name: Distance Closest Basket
+  MaxSensorRange: 10
+  hasPriorityTarget: 1
+  priorityObjectTypeName: NNC_Demo_Basket, Assembly-CSharp, Version=0.0.0.0, Culture=neutral,
+    PublicKeyToken=null

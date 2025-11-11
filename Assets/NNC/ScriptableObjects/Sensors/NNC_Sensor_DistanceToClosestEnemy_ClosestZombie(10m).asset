@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 25bfa55374b2c2b45b0310b6b1cd08f8, type: 3}
+  m_Name: NNC_Sensor_DistanceToClosestEnemy_ClosestZombie(10m)
+  m_EditorClassIdentifier: 
+  Name: ClosestZombie(10m)
+  maxDetectionRange: 10
+  hasPriorityTarget: 1
+  priorityEnemyTypeName: NNC_Demo_Zombie, Assembly-CSharp, Version=0.0.0.0, Culture=neutral,
+    PublicKeyToken=null

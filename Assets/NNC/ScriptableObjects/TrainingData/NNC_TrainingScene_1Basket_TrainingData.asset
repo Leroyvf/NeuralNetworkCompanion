@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 06ccf050d2880474baad7c83306239d6, type: 3}
+  m_Name: NNC_TrainingScene_1Basket_TrainingData
+  m_EditorClassIdentifier: 
+  SceneName: NNC_TrainingScene_1Basket
+  companionNN: {fileID: 11400000, guid: 5d5fafafaa4970f41af293eea631208a, type: 2}
+  movementNN: {fileID: 11400000, guid: 7147bfeb34b56cb4e85ad676d5379396, type: 2}
+  neuralStates:
+  - {fileID: 11400000, guid: ee9086f03b804e3489416d5690d662a5, type: 2}
+  - {fileID: 11400000, guid: 658ec80675efa6640b5714efbc7ab512, type: 2}

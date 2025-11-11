@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 41b30e35a3aa3c14397ee60a53a3a06c, type: 3}
+  m_Name: NNC_Action_Wait_Idle
+  m_EditorClassIdentifier: 
+  Name: Idle
+  OverrideMovement: 0
+  hasFixedActionLength: 1
+  actionTime: 3
+  hasActionEnded: 0

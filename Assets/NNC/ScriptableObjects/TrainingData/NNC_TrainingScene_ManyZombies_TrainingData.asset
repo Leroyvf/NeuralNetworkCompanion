@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 06ccf050d2880474baad7c83306239d6, type: 3}
+  m_Name: NNC_TrainingScene_ManyZombies_TrainingData
+  m_EditorClassIdentifier: 
+  SceneName: NNC_TrainingScene_ManyZombies
+  companionNN: {fileID: 11400000, guid: e02cf8372b0e5164d8e92ae87763de79, type: 2}
+  movementNN: {fileID: 11400000, guid: f69ef5e8f77065a45856a8004d434a95, type: 2}
+  neuralStates:
+  - {fileID: 11400000, guid: 3149783e4068da044af4ef5c5a98b930, type: 2}
+  - {fileID: 11400000, guid: f2c5561b142f637429e9c119f0789eac, type: 2}

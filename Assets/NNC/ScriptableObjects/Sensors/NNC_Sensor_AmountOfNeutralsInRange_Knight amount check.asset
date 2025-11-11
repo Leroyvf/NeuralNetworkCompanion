@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aeb1e32dbabfea44f88d17fa238925c4, type: 3}
+  m_Name: NNC_Sensor_AmountOfNeutralsInRange_Knight amount check
+  m_EditorClassIdentifier: 
+  Name: Knight amount check
+  maxDetectionRange: 20
+  maxDetectionAmount: 5
+  hasPriorityTarget: 1
+  priorityNeutralTypeName: NNC_Demo_Knight, Assembly-CSharp, Version=0.0.0.0, Culture=neutral,
+    PublicKeyToken=null

@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1152b5f3633ba7147858605eddade213, type: 3}
+  m_Name: NNC_State_Exploration_Exploration
+  m_EditorClassIdentifier: 
+  Name: Exploration
+  OverrideMovement: 0
+  NNConfig: {fileID: 11400000, guid: 049e1a80051b53740be0536161780603, type: 2}
+  actions: []

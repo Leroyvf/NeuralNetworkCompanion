@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0ddc622dce684d149b96e7fa3fec796d, type: 3}
+  m_Name: NNC_NeuralNetworkConfig_Combat
+  m_EditorClassIdentifier: 
+  Name: Combat
+  NNSize: 06000000090000000900000003000000
+  NNFrequency: 1
+  learningRate: 0.01
+  trainingAmount: 50
+  memoryDecayTime: 10
+  Sensors:
+  - {fileID: 11400000, guid: 9e7464670a204084889b554a6b4ea2c1, type: 2}
+  - {fileID: 11400000, guid: 87e6bd3762e4aea4192cccb28ef0a8b4, type: 2}
+  - {fileID: 11400000, guid: 04e513b62a748f94c81d9ada3e99171f, type: 2}
+  - {fileID: 11400000, guid: a098e5f2bd57e9548987d358edc65e08, type: 2}
+  - {fileID: 11400000, guid: f582b6a0030a4cf4da91de595ecd69ea, type: 2}
+  - {fileID: 11400000, guid: 49d9de1ea2110dd47ac2751dd31e1246, type: 2}
+  OutputType: 1
+  OutputStates:
+  - {fileID: 11400000, guid: 83c5342ea7f7795449515e2abe2ccfa9, type: 2}
+  - {fileID: 0}
+  OutputActions:
+  - {fileID: 11400000, guid: 162d97e2fb7d64143bf02c5250aa3e58, type: 2}
+  - {fileID: 11400000, guid: d79ae0cedf47a3240bdd2da11e1a0aed, type: 2}
+  - {fileID: 11400000, guid: 4f1c930d6a2f6a54e8cf7a8b8b2a1e53, type: 2}
+  OutputMovement: []

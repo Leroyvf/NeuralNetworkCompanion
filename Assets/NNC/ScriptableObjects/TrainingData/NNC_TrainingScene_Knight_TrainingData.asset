@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 06ccf050d2880474baad7c83306239d6, type: 3}
+  m_Name: NNC_TrainingScene_Knight_TrainingData
+  m_EditorClassIdentifier: 
+  SceneName: NNC_TrainingScene_Knight
+  companionNN: {fileID: 11400000, guid: 1046a12ea0098a849a22f2003aed7697, type: 2}
+  movementNN: {fileID: 11400000, guid: cc4f2e07d5487fd488968e6cc4cb5444, type: 2}
+  neuralStates:
+  - {fileID: 11400000, guid: 4a5da73a299f10146a0035588d59083a, type: 2}
+  - {fileID: 11400000, guid: e5fe0be26a29b3d46b31b70a55106e16, type: 2}
